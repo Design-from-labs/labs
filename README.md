@@ -28,6 +28,13 @@ npm i @designfrom/react                                     # import { Button } 
 See [docs/registry.md](docs/registry.md) for the namespace, the base item and
 the shadcn MCP server setup for Claude Code.
 
+## Agent skills
+
+- [Bulletproof React Components](skills/bulletproof-react-components/SKILL.md) gives
+  coding agents ten rules for building and reviewing reusable React and Next.js
+  components. The skill folder includes the full guide and all rule files.
+  For background, see [Shu Ding’s article](https://shud.in/thoughts/build-bulletproof-react-components) (S-427).
+
 ## How it works
 
 Everything published is generated from canonical content: one shadcn

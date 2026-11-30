@@ -2209,3 +2209,13 @@ sources:
     visibility: public
     used-in: [content/components/liquid-taffy/liquid-taffy-engine]
     note: "The engine plays sound only inside a user gesture."
+  - id: S-427
+    title: "Building Bulletproof React Components"
+    author: "Shu Ding"
+    kind: article
+    url: "https://shud.in/thoughts/build-bulletproof-react-components"
+    license: "No license stated on the article"
+    accessed: 2026-11-30
+    visibility: public
+    used-in: [README.md, skills/bulletproof-react-components]
+    note: "Background reading for the React component skill."
