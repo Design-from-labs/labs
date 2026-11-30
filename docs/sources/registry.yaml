@@ -364,3 +364,13 @@ sources:
     accessed: 2026-10-12
     visibility: public
     used-in: [docs/decisions/0009-primitive-variants.md]
+  - id: S-427
+    title: "Building Bulletproof React Components"
+    author: "Shu Ding"
+    kind: article
+    url: "https://shud.in/thoughts/build-bulletproof-react-components"
+    license: "No license stated on the article"
+    accessed: 2026-11-30
+    visibility: public
+    used-in: [README.md, skills/bulletproof-react-components]
+    note: "Background reading for the React component skill."
